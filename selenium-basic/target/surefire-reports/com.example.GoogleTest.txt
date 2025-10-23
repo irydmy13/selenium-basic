@@ -1,0 +1,26 @@
+-------------------------------------------------------------------------------
+Test set: com.example.GoogleTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 4.176 s <<< FAILURE! -- in com.example.GoogleTest
+com.example.GoogleTest.seleniumTest -- Time elapsed: 0.822 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problems: 
+	Syntax error, insert ")" to complete MethodInvocation
+	Syntax error, insert ";" to complete LocalVariableDeclarationStatement
+
+	at com.example.GoogleTest.seleniumTest(GoogleTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.GoogleTest.selectDropdown_setValue -- Time elapsed: 0.804 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problems: 
+	Select cannot be resolved to a type
+	Select cannot be resolved to a type
+
+	at com.example.GoogleTest.selectDropdown_setValue(GoogleTest.java:57)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
